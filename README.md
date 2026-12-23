@@ -1,4 +1,4 @@
-# Ruicho Secondary School website
+# Mwanza Secondary School website
 
 A simple, responsive static website built with HTML, CSS and a small amount of JavaScript.
 
