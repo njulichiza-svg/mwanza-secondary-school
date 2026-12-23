@@ -1,0 +1,86 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--yellow:#f4c323;--yellow-dark:#dca900;--ink:#20201d;--muted:#68675f;--cream:#fffaf0;--line:#e9e3d4}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+.topbar{background:var(--yellow);font-size:12px;font-weight:700;letter-spacing:.04em}
+.topbar-inner{min-height:36px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.topbar a:hover{text-decoration:underline}
+.site-header{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #eee}
+.nav-wrap{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.crest{width:53px;height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--yellow);border:2px solid #292820;clip-path:polygon(50% 0,94% 12%,90% 72%,50% 100%,10% 72%,6% 12%);font-family:"Libre Baskerville",serif;font-weight:700}
+.crest>span{font-size:25px;line-height:1.1}
+.crest small{font:700 6px "DM Sans",sans-serif;letter-spacing:.03em}
+.brand-name{font:700 22px "Libre Baskerville",serif;letter-spacing:.01em;line-height:1.2}
+.brand-name small{display:block;font:700 10px "DM Sans",sans-serif;letter-spacing:.19em;margin-top:5px}
+.navigation{display:flex;align-items:center;gap:25px}
+.navigation a{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:10px 0;border-bottom:2px solid transparent}
+.navigation a:hover,.navigation a.active{border-color:var(--yellow-dark)}
+.menu-toggle{display:none;background:none;border:0;font-size:27px;cursor:pointer}
+.hero{height:500px;position:relative;display:flex;align-items:center;background:#5a564a url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2000&q=85") center 48%/cover no-repeat;color:white}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,17,15,.82) 0%,rgba(16,17,15,.57) 48%,rgba(16,17,15,.08) 100%)}
+.hero-content{position:relative;z-index:1;padding-bottom:20px}
+.eyebrow{font-size:11px;letter-spacing:.2em;font-weight:700;color:#a77c00;margin-bottom:14px}
+.eyebrow.light{color:var(--yellow)}
+h1,h2{font-family:"Libre Baskerville",Georgia,serif;line-height:1.22;letter-spacing:-.035em}
+h1{font-size:clamp(36px,5vw,59px);max-width:690px}
+h1 em{font-style:normal;color:var(--yellow)}
+.hero-copy{max-width:510px;margin:22px 0 29px;color:#f2f0e9;font-size:16px}
+.button{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:.2s}
+.button-yellow{background:var(--yellow);color:#171713}
+.button-yellow:hover{background:#ffd84b;transform:translateY(-2px)}
+.button-dark{background:var(--ink);color:white}
+.button-dark:hover{background:#3d3b32}
+.hero-caption{position:absolute;right:24px;bottom:20px;font-size:9px;letter-spacing:.2em;color:#fff}
+.quick-links{display:grid;grid-template-columns:repeat(3,1fr);padding-top:28px;padding-bottom:28px;gap:14px}
+.quick-card{display:flex;align-items:center;gap:15px;padding:17px 18px;border:1px solid var(--line);background:#fff}
+.quick-card:hover{border-color:var(--yellow-dark);background:var(--cream)}
+.round-icon{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:var(--yellow);font-size:22px;flex-shrink:0}
+.quick-card strong,.quick-card small{display:block}
+.quick-card strong{font-size:13px}
+.quick-card small{font-size:11px;color:var(--muted);margin-top:2px}
+.section{padding:82px 0}
+.about-section{background:var(--cream)}
+.split{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:65px}
+.section-copy h2,.section-heading h2,.admissions-inner h2,.student-life h2{font-size:clamp(29px,3.5vw,40px);margin-bottom:18px}
+.section-copy>p:not(.eyebrow),.admissions-inner p:not(.eyebrow){font-size:14px;color:var(--muted);max-width:490px}
+.text-link{display:inline-block;margin-top:23px;font-size:12px;font-weight:700;border-bottom:1px solid var(--yellow-dark);padding-bottom:5px}
+.text-link span{color:#b18400;margin-left:9px}
+.about-photo{min-height:350px;background:url("https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=1200&q=85") center/cover no-repeat;box-shadow:16px 16px 0 var(--yellow)}
+.section-heading{text-align:center;max-width:650px;margin:0 auto 38px}
+.section-heading h2{margin-bottom:10px}
+.section-heading>p:last-child{font-size:13px;color:var(--muted)}
+.academic-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.academic-item{padding:25px 22px 28px;border-right:1px solid var(--line)}
+.academic-item:last-child{border-right:0}
+.number{font:700 12px "Libre Baskerville",serif;color:#b18400}
+.academic-item h3{font-size:15px;margin:17px 0 9px}
+.academic-item p{font-size:12px;color:var(--muted)}
+.small-note{font-size:10px;color:#858176;margin-top:16px;text-align:center}
+.student-life{background:#24251f;color:#fff;padding:75px 0}
+.student-life-inner{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+.student-life h2{font-size:clamp(30px,3.5vw,42px)}
+.student-life p:not(.eyebrow){font-size:13px;color:#d0cfc8;max-width:480px}
+.life-list{border-top:1px solid #55564e}
+.life-list div{padding:14px 0;border-bottom:1px solid #55564e;font-size:13px}
+.life-list span{color:var(--yellow);font-size:10px;font-weight:700;margin-right:20px}
+.admissions-section{background:#fff}
+.admissions-inner{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.admissions-inner>div{max-width:650px}
+.admissions-inner h2{margin-bottom:12px}
+footer{background:var(--yellow);color:#24231e}
+.footer-main{padding-top:48px;padding-bottom:42px;display:grid;grid-template-columns:1.4fr 1fr .6fr;gap:60px}
+.footer-brand .brand-name{font-size:18px}
+.crest-light{background:#fff;border-color:#24231e}
+.footer-about>p{font-size:11px;margin-top:18px}
+footer h3{font-size:12px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:17px}
+.footer-contact p{font-size:11px;margin:10px 0}
+.footer-contact p span{display:block;font-size:8px;font-weight:700;letter-spacing:.14em;margin-bottom:2px;opacity:.7}
+.footer-contact a:hover,.footer-links a:hover{text-decoration:underline}
+.footer-links a{display:block;font-size:11px;margin:8px 0}
+.footer-bottom{background:#20201d;color:#ddd;padding:14px 0;font-size:10px}
+@media(max-width:900px){.navigation{gap:14px}.navigation a{font-size:10px}.brand-name{font-size:18px}.split{gap:35px}.footer-main{gap:30px}}
+@media(max-width:720px){.container{width:min(100% - 32px,560px)}.topbar-inner{justify-content:center;min-height:34px}.topbar-inner>span{display:none}.nav-wrap{min-height:75px}.brand-name{font-size:17px}.brand-name small{font-size:8px}.crest{width:46px;height:51px}.menu-toggle{display:block}.navigation{display:none;position:absolute;top:75px;left:0;right:0;background:#fff;padding:12px 24px 20px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.navigation.open{display:flex}.navigation a{font-size:12px;padding:11px 0}.hero{height:470px;background-position:58% center}.hero-shade{background:linear-gradient(90deg,rgba(16,17,15,.82),rgba(16,17,15,.37))}.hero-content{padding-top:20px}.hero-copy{font-size:14px}.hero-caption{font-size:8px}.quick-links{grid-template-columns:1fr;padding-top:18px;padding-bottom:18px;gap:8px}.quick-card{padding:12px}.section{padding:58px 0}.split,.student-life-inner{grid-template-columns:1fr;gap:32px}.about-photo{min-height:260px;order:-1;box-shadow:9px 9px 0 var(--yellow)}.academic-grid{grid-template-columns:1fr 1fr}.academic-item:nth-child(2){border-right:0}.academic-item:nth-child(-n+2){border-bottom:1px solid var(--line)}.academic-item{padding:20px 14px}.student-life{padding:58px 0}.student-life-inner{gap:28px}.admissions-inner{align-items:flex-start;flex-direction:column;gap:22px}.footer-main{grid-template-columns:1fr 1fr;gap:30px}.footer-about{grid-column:1/-1}.footer-bottom{font-size:9px}}
+@media(max-width:390px){.brand-name{font-size:15px}.crest{width:42px;height:47px}.academic-grid{grid-template-columns:1fr}.academic-item{border-right:0;border-bottom:1px solid var(--line)!important}.academic-item:last-child{border-bottom:0!important}.footer-main{grid-template-columns:1fr}.footer-about{grid-column:auto}}
